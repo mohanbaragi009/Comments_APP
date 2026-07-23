@@ -1,4 +1,4 @@
-In this project, let's build a **Comments App** by applying the concepts we have learned till now.
+In this project, let's build a **Comments App** 
 
 ### Refer to the image below:
 
@@ -84,22 +84,10 @@ import {formatDistanceToNow} from 'date-fns'
 console.log(formatDistanceToNow(new Date())) // less than a minute
 ```
 
-</details>
-
-### Important Note
-
-<details>
 <summary>Click to view</summary>
 
 <br/>
 
-**The following instructions are required for the tests to pass**
-
-- HTML input element for name should have the placeholder as **Your Name**
-- HTML textarea element for comment should have the placeholder as **Your Comment**
-- The **Like** image for each comment should have the alt as **like**
-- The **Delete** button for each comment should have the data-testid as **delete**
-- To display how much time ago the comment was posted, we will use `formatDistanceToNow` function from **date-fns** package
 
 </details>
 
@@ -144,10 +132,3 @@ console.log(formatDistanceToNow(new Date())) // less than a minute
 - Roboto
 
 </details>
-
-> ### _Things to Keep in Mind_
->
-> - All components you implement should go in the `src/components` directory.
-> - Don't change the component folder names as those are the files being imported into the tests.
-> - **Do not remove the pre-filled code**
-> - Want to quickly review some of the concepts you’ve been learning? Take a look at the Cheat Sheets.
